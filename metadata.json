@@ -1,0 +1,6 @@
+{
+  "name": "19XX: The War Against Destiny - Arcade Shmup",
+  "description": "Capcom classic arcade recreation of 19XX: The War Against Destiny featuring lightning lock-on charge, iconic WW2 dieselpunk fighters, multi-stage bosses, and retro arcade cabinet mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
