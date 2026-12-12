@@ -1,5 +1,5 @@
 /**
- * 19XX: The War Against Destiny - Arcade Shmup Re-creation
+ * CLOUD ACES - original arcade shmup
  * Full React + Canvas + Web Audio architecture
  */
 
@@ -21,7 +21,7 @@ export default function App() {
 
   // Synced state for React HUD & Modals
   const [gameState, setGameState] = useState<GameState>('TITLE');
-  const [planeType, setPlaneType] = useState<PlaneType>('LIGHTNING');
+  const [planeType, setPlaneType] = useState<PlaneType>('HAWKTAIL');
   const [score, setScore] = useState(0);
   const [hiScore, setHiScore] = useState(50000);
   const [lives, setLives] = useState(3);

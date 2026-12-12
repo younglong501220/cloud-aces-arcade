@@ -106,7 +106,7 @@ export const HUD: React.FC<HUDProps> = ({
         </div>
       </div>
 
-      {/* Bottom Zone: 19XX Lightning Charge Meter */}
+      {/* Bottom Zone: storm charge meter */}
       <div className="flex items-end justify-between w-full pb-1">
         {/* Charge Meter Container */}
         <div className="space-y-1">

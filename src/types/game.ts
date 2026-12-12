@@ -7,7 +7,7 @@ export type GameState =
   | 'STAGE_CLEAR'
   | 'GAME_OVER';
 
-export type PlaneType = 'LIGHTNING' | 'SHINDEN' | 'MOSQUITO';
+export type PlaneType = 'HAWKTAIL' | 'KESTREL' | 'MAPLEWING';
 
 export interface PlaneConfig {
   id: PlaneType;

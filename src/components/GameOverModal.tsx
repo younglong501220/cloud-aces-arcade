@@ -69,7 +69,7 @@ export const GameOverModal: React.FC<GameOverModalProps> = ({
             {isVictory ? 'MISSION ACCOMPLISHED' : 'GAME OVER'}
           </h2>
           <p className="text-xs text-neutral-400 mt-1">
-            {isVictory ? '太平洋空中要塞擊墜！命運作戰大捷' : '戰機全數殉職 · 防空警戒線失守'}
+            {isVictory ? '太平洋空中要塞擊墜！雲海作戰大捷' : '戰機全數殉職 · 防空警戒線失守'}
           </p>
         </div>
 
@@ -114,7 +114,7 @@ export const GameOverModal: React.FC<GameOverModalProps> = ({
           </div>
 
           <div className="bg-neutral-950/40 p-2.5 rounded border border-neutral-800/60">
-            <span className="text-neutral-400 block text-[10px]">雷擊發動 LIGHTNING</span>
+            <span className="text-neutral-400 block text-[10px]">雷擊發動 STORM</span>
             <span className="text-cyan-400 font-bold text-sm">⚡ {stats.lightningUsed} 次</span>
           </div>
         </div>

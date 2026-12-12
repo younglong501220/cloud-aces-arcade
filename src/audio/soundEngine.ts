@@ -1,5 +1,5 @@
 /**
- * 19XX Arcade Web Audio Synthesizer
+ * CLOUD ACES Web Audio synthesizer
  * Fully self-contained synth engine delivering authentic CPS2 arcade FM tones,
  * thunder arcs, explosions, pickups, and driving retro BGM without external assets.
  */
@@ -61,21 +61,21 @@ class SoundEngine {
   }
 
   // Shoot SFX tailored for each aircraft
-  public playShoot(style: 'LIGHTNING' | 'SHINDEN' | 'MOSQUITO' = 'LIGHTNING') {
+  public playShoot(style: 'HAWKTAIL' | 'KESTREL' | 'MAPLEWING' = 'HAWKTAIL') {
     if (!this.ctx || this.isMuted || !this.sfxGain) return;
     const now = this.ctx.currentTime;
 
     const osc = this.ctx.createOscillator();
     const gain = this.ctx.createGain();
 
-    if (style === 'LIGHTNING') {
+    if (style === 'HAWKTAIL') {
       // Twin vulcan punch
       osc.type = 'sawtooth';
       osc.frequency.setValueAtTime(680, now);
       osc.frequency.exponentialRampToValueAtTime(140, now + 0.07);
       gain.gain.setValueAtTime(0.12, now);
       gain.gain.linearRampToValueAtTime(0.001, now + 0.07);
-    } else if (style === 'SHINDEN') {
+    } else if (style === 'KESTREL') {
       // Fast high-pitch quad cannon
       osc.type = 'square';
       osc.frequency.setValueAtTime(920, now);
@@ -153,7 +153,7 @@ class SoundEngine {
     }
   }
 
-  // 19XX Iconic Lightning Lock-On discharge
+  // Storm lock-on discharge
   public playLightningRelease() {
     if (!this.ctx || this.isMuted || !this.sfxGain) return;
     const now = this.ctx.currentTime;
@@ -366,19 +366,19 @@ class SoundEngine {
     });
   }
 
-  // Authentic 19XX Style Arcade Driving Chiptune BGM
+  // Original driving chiptune BGM
   public startBGM() {
     if (this.bgmTimer) return;
     this.init();
 
     // 16-step bassline and arpeggio sequence
     const bassline = [
-      110, 110, 130.81, 146.83, 110, 110, 98, 87.31,
-      110, 110, 164.81, 146.83, 130.81, 110, 123.47, 98
+      98, 98, 146.83, 98, 116.54, 116.54, 130.81, 146.83,
+      87.31, 87.31, 130.81, 87.31, 98, 116.54, 130.81, 146.83
     ];
     const melody = [
-      440, 0, 523.25, 587.33, 0, 440, 659.25, 587.33,
-      523.25, 0, 440, 392, 440, 0, 659.25, 783.99
+      392, 0, 466.16, 0, 587.33, 523.25, 0, 466.16,
+      440, 0, 349.23, 392, 0, 466.16, 523.25, 587.33
     ];
 
     this.bgmTimer = window.setInterval(() => {

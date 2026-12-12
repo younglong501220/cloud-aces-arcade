@@ -13,21 +13,21 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({ onStart, hiScore }) =>
     >
       {/* Top Banner */}
       <div className="flex justify-between items-center text-xs font-mono text-neutral-400">
-        <span>© 1996 CAPCOM CO., LTD.</span>
+        <span>ORIGINAL ARCADE 2026</span>
         <span className="text-amber-400">HI-SCORE: {hiScore.toString().padStart(6, '0')}</span>
       </div>
 
       {/* Center Arcade Logo Block */}
       <div className="my-auto space-y-3">
         <div className="space-y-1">
-          <h1 className="text-5xl sm:text-6xl font-black font-['Impact'] tracking-wide text-transparent bg-clip-text bg-gradient-to-b from-yellow-300 via-red-500 to-red-800 drop-shadow-[0_4px_16px_rgba(255,0,0,0.8)]">
-            19XX
+          <h1 className="text-4xl sm:text-5xl font-black font-['Impact'] tracking-wide text-transparent bg-clip-text bg-gradient-to-b from-yellow-300 via-red-500 to-red-800 drop-shadow-[0_4px_16px_rgba(255,0,0,0.8)]">
+            CLOUD ACES
           </h1>
           <div className="text-sm sm:text-base font-bold font-['Chakra_Petch'] tracking-widest text-amber-400">
-            THE WAR AGAINST DESTINY
+            SKY FRONT OF THE CLOUD SEA
           </div>
           <div className="text-xs text-cyan-300 font-medium">
-            《威虎戰機：命運之戰》經典街機復刻
+            《雲海王牌》原創街機縱向射擊
           </div>
         </div>
 
@@ -39,7 +39,7 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({ onStart, hiScore }) =>
           </div>
           <div className="flex items-center gap-1.5 text-amber-400 font-bold">
             <span>✈️ 三大傳奇戰機:</span>
-            <span className="text-white text-[11px]">閃電式 / 震電式 / 蚊式戰機</span>
+            <span className="text-white text-[11px]">鷹尾式 / 紅隼式 / 楓翼式戰機</span>
           </div>
           <div className="flex items-center gap-1.5 text-red-400 font-bold">
             <span>💣 終極全域爆彈:</span>

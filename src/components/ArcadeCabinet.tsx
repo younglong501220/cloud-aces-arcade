@@ -38,14 +38,14 @@ export const ArcadeCabinet: React.FC<ArcadeCabinetProps> = ({
           <div className="flex flex-col">
             <div className="flex items-center gap-1.5">
               <span className="text-xl sm:text-2xl font-black font-['Impact'] tracking-wider text-red-500 drop-shadow-[0_0_8px_#ff1e00]">
-                19XX
+                CLOUD ACES
               </span>
               <span className="text-[10px] sm:text-xs font-black font-['Chakra_Petch'] tracking-widest text-amber-400 bg-amber-950/60 px-1.5 py-0.5 rounded border border-amber-600/40">
-                CAPCOM ARCADE
+                ORIGINAL ARCADE
               </span>
             </div>
             <span className="text-[9px] sm:text-[10px] font-bold tracking-widest text-slate-300 uppercase font-mono">
-              THE WAR AGAINST DESTINY · 命運之戰
+              SKY FRONT OF THE CLOUD SEA · 雲海前線
             </span>
           </div>
 

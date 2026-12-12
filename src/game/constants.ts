@@ -4,12 +4,12 @@ export const CANVAS_WIDTH = 480;
 export const CANVAS_HEIGHT = 680;
 
 export const PLANES: Record<PlaneType, PlaneConfig> = {
-  LIGHTNING: {
-    id: 'LIGHTNING',
-    name: 'P-38 LIGHTNING',
-    subName: '閃電式長程重戰機',
+  HAWKTAIL: {
+    id: 'HAWKTAIL',
+    name: 'TB-7 HAWKTAIL',
+    subName: '鷹尾式雙尾樑重戰機',
     typeDesc: '全能平衡型 / 雙發動機重型火炮',
-    origin: 'USAAF ALLIED FORCE',
+    origin: 'NORTHWIND SQUADRON',
     speed: 5.2,
     fireRate: 6,
     shotPower: 12,
@@ -18,12 +18,12 @@ export const PLANES: Record<PlaneType, PlaneConfig> = {
     accentColor: '#00d2ff',
     hullColor: '#3a4b53',
   },
-  SHINDEN: {
-    id: 'SHINDEN',
-    name: 'J7W1 SHINDEN',
-    subName: '震電式前翼局地攔截機',
+  KESTREL: {
+    id: 'KESTREL',
+    name: 'KX-3 KESTREL',
+    subName: '紅隼式前翼攔截機',
     typeDesc: '極速高機動 / 扇形擴散多管連射',
-    origin: 'KYUSHU PACIFIC FLEET',
+    origin: 'CORAL BAY WING',
     speed: 6.0,
     fireRate: 5,
     shotPower: 9,
@@ -32,12 +32,12 @@ export const PLANES: Record<PlaneType, PlaneConfig> = {
     accentColor: '#39ff14',
     hullColor: '#25442e',
   },
-  MOSQUITO: {
-    id: 'MOSQUITO',
-    name: 'DH.98 MOSQUITO',
-    subName: '蚊式木隼重裝轟炸殲擊機',
+  MAPLEWING: {
+    id: 'MAPLEWING',
+    name: 'MW-9 MAPLEWING',
+    subName: '楓翼式重裝轟炸殲擊機',
     typeDesc: '高耐久重裝甲 / 高爆穿甲迫擊加農砲',
-    origin: 'ROYAL AIR BRIGADE',
+    origin: 'HIGHLAND AIR GUARD',
     speed: 4.5,
     fireRate: 7,
     shotPower: 17,

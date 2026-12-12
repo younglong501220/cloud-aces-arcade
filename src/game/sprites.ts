@@ -128,20 +128,20 @@ export class SpriteRenderer {
     flameGrad.addColorStop(1, 'transparent');
     ctx.fillStyle = flameGrad;
 
-    if (planeType === 'LIGHTNING') {
+    if (planeType === 'HAWKTAIL') {
       // Twin-boom twin jets
       ctx.fillRect(-16, 20, 5, flameH);
       ctx.fillRect(11, 20, 5, flameH);
       this.drawP38(ctx);
-    } else if (planeType === 'SHINDEN') {
+    } else if (planeType === 'KESTREL') {
       // Pusher propeller engine at the rear
       ctx.fillRect(-4, 22, 8, flameH + 4);
-      this.drawShinden(ctx);
+      this.drawKestrel(ctx);
     } else {
-      // DH.98 Mosquito twin nacelle engines
+      // Maplewing twin nacelle engines
       ctx.fillRect(-18, 18, 6, flameH);
       ctx.fillRect(12, 18, 6, flameH);
-      this.drawMosquito(ctx);
+      this.drawMaplewing(ctx);
     }
 
     // Charging Lightning Aura
@@ -185,7 +185,7 @@ export class SpriteRenderer {
     ctx.restore();
   }
 
-  // P-38 Lightning: Iconic twin booms, central pod, twin tailfins
+  // TB-7 Hawktail: twin booms, central pod, twin tailfins
   private drawP38(ctx: CanvasRenderingContext2D) {
     // Twin Booms (Port & Starboard)
     ctx.fillStyle = '#3c4f5c';
@@ -209,7 +209,7 @@ export class SpriteRenderer {
     ctx.ellipse(0, -4, 9, 24, 0, 0, Math.PI * 2);
     ctx.fill();
 
-    // Red wingtips (Capcom 19XX insignia)
+    // Wingtip markings
     ctx.fillStyle = '#e63946';
     ctx.fillRect(28, 2, 6, 8);
     ctx.fillRect(-34, 2, 6, 8);
@@ -227,8 +227,8 @@ export class SpriteRenderer {
     ctx.fillRect(-1, -14, 2, 8);
   }
 
-  // J7W Shinden: Forward canards, swept wings, pusher-prop rear
-  private drawShinden(ctx: CanvasRenderingContext2D) {
+  // KX-3 Kestrel: forward canards, swept wings, pusher-prop rear
+  private drawKestrel(ctx: CanvasRenderingContext2D) {
     // Main swept delta wings
     ctx.fillStyle = '#2d5a37';
     ctx.beginPath();
@@ -271,8 +271,8 @@ export class SpriteRenderer {
     ctx.fill();
   }
 
-  // DH.98 Mosquito: Broad wooden wings, streamlined nose, heavy twin nacelles
-  private drawMosquito(ctx: CanvasRenderingContext2D) {
+  // MW-9 Maplewing: broad wings, streamlined nose, heavy twin nacelles
+  private drawMaplewing(ctx: CanvasRenderingContext2D) {
     // Engine nacelles
     ctx.fillStyle = '#483c32';
     ctx.fillRect(-20, -14, 10, 32);
@@ -540,7 +540,7 @@ export class SpriteRenderer {
     ctx.fillStyle = '#cfd8dc';
     ctx.font = 'bold 10px monospace';
     ctx.textAlign = 'center';
-    ctx.fillText('EX-DESTINY GOLIATHAN', 0, -20);
+    ctx.fillText('SKY FORTRESS GOLIATH', 0, -20);
 
     // 7. Boss Health Bar (Top of Screen Bezel HUD)
     ctx.restore();
@@ -571,7 +571,7 @@ export class SpriteRenderer {
     ctx.fillStyle = '#ffffff';
     ctx.font = 'bold 9px monospace';
     ctx.textAlign = 'left';
-    ctx.fillText('TARGET: DESTINY GOLIATHAN', barX, barY - 4);
+    ctx.fillText('TARGET: SKY FORTRESS GOLIATH', barX, barY - 4);
     ctx.textAlign = 'right';
     ctx.fillText(`${Math.ceil(hpRatio * 100)}%`, barX + barW, barY - 4);
     ctx.restore();
@@ -587,7 +587,7 @@ export class SpriteRenderer {
       ctx.shadowBlur = 8;
       ctx.fillRect(bullet.x - bullet.radius, bullet.y - bullet.radius * 2.5, bullet.radius * 2, bullet.radius * 5);
     } else {
-      // 19XX Classic Glowing Orange/Red Enemy Orb Bullet
+      // Glowing orange/red enemy orb bullet
       ctx.shadowColor = bullet.glowColor;
       ctx.shadowBlur = 6;
 
@@ -605,7 +605,7 @@ export class SpriteRenderer {
     ctx.restore();
   }
 
-  // Draw 19XX Signature Lightning Lock-On
+  // Draw storm lock-on bolt
   public drawLightning(ctx: CanvasRenderingContext2D, bolt: LightningTarget) {
     ctx.save();
     ctx.strokeStyle = '#00ffff';

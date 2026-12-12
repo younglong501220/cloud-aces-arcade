@@ -31,7 +31,7 @@ export class GameEngine {
 
   // Game state
   public state: GameState = 'TITLE';
-  public planeType: PlaneType = 'LIGHTNING';
+  public planeType: PlaneType = 'HAWKTAIL';
 
   // Player Aircraft
   public playerX = CANVAS_WIDTH / 2;
@@ -104,7 +104,7 @@ export class GameEngine {
     this.renderer = new SpriteRenderer();
 
     // Load saved high score
-    const savedHi = localStorage.getItem('19xx_hiscore');
+    const savedHi = localStorage.getItem('cloudaces_hiscore');
     if (savedHi) {
       const parsed = parseInt(savedHi, 10);
       if (!isNaN(parsed) && parsed > 0) {
@@ -221,7 +221,7 @@ export class GameEngine {
         branches: [],
       });
 
-      const dmg = this.planeType === 'MOSQUITO' ? 45 : 32;
+      const dmg = this.planeType === 'MAPLEWING' ? 45 : 32;
       en.hp -= dmg;
       this.createExplosion(en.x, en.y, 'medium');
 
@@ -241,7 +241,7 @@ export class GameEngine {
         branches: [],
       });
 
-      const bossDmg = this.planeType === 'MOSQUITO' ? 55 : 38;
+      const bossDmg = this.planeType === 'MAPLEWING' ? 55 : 38;
       this.boss.hp -= bossDmg;
       this.createExplosion(this.boss.x + (Math.random() - 0.5) * 60, this.boss.y + (Math.random() - 0.5) * 30, 'large');
     }
@@ -321,7 +321,7 @@ export class GameEngine {
     if (this.score > this.hiScore) {
       this.hiScore = this.score;
       this.stats.hiScore = this.hiScore;
-      localStorage.setItem('19xx_hiscore', this.hiScore.toString());
+      localStorage.setItem('cloudaces_hiscore', this.hiScore.toString());
     }
     this.stats.score = this.score;
 
@@ -429,7 +429,7 @@ export class GameEngine {
 
     const baseDmg = planeCfg.shotPower;
 
-    if (this.planeType === 'LIGHTNING') {
+    if (this.planeType === 'HAWKTAIL') {
       // Twin vulcan cannons + wing pods
       if (this.powerLevel === 1) {
         this.spawnBullet(this.playerX - 7, this.playerY - 20, 0, -15, 3, baseDmg, '#00d2ff', '#00f0ff');
@@ -449,7 +449,7 @@ export class GameEngine {
           this.spawnBullet(this.playerX, this.playerY - 30, 0, -18, 5, baseDmg * 1.8, '#ffd700', '#ff9900', true);
         }
       }
-    } else if (this.planeType === 'SHINDEN') {
+    } else if (this.planeType === 'KESTREL') {
       // Wide fan spread shot
       const count = this.powerLevel === 1 ? 3 : this.powerLevel === 2 ? 5 : this.powerLevel === 3 ? 7 : 9;
       const spreadAngle = (count - 1) * 6;
@@ -470,7 +470,7 @@ export class GameEngine {
         );
       }
     } else {
-      // Mosquito: Heavy explosive ordnance
+      // Maplewing: heavy explosive ordnance
       const count = this.powerLevel === 1 ? 2 : this.powerLevel === 2 ? 3 : 4;
       for (let i = 0; i < count; i++) {
         const offset = (i - (count - 1) / 2) * 14;

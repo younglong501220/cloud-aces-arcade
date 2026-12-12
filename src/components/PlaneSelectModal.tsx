@@ -8,7 +8,7 @@ interface PlaneSelectModalProps {
 }
 
 export const PlaneSelectModal: React.FC<PlaneSelectModalProps> = ({ onSelect, onCancel }) => {
-  const [selectedId, setSelectedId] = useState<PlaneType>('LIGHTNING');
+  const [selectedId, setSelectedId] = useState<PlaneType>('HAWKTAIL');
   const planeList = Object.values(PLANES);
   const current = PLANES[selectedId];
 
@@ -20,7 +20,7 @@ export const PlaneSelectModal: React.FC<PlaneSelectModalProps> = ({ onSelect, on
           <div className="flex items-center gap-2">
             <span className="w-2.5 h-2.5 bg-red-500 rounded-full animate-ping" />
             <span className="text-xs uppercase tracking-widest text-red-400 font-bold font-mono">
-              OPERATION: DESTINY WARRIOR
+              OPERATION: CLOUD SEA
             </span>
           </div>
           {onCancel && (
@@ -84,7 +84,7 @@ export const PlaneSelectModal: React.FC<PlaneSelectModalProps> = ({ onSelect, on
                   }}
                 >
                   <span className="text-3xl filter drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">
-                    {plane.id === 'LIGHTNING' ? '🛩️' : plane.id === 'SHINDEN' ? '🚀' : '✈️'}
+                    {plane.id === 'HAWKTAIL' ? '🛩️' : plane.id === 'KESTREL' ? '🚀' : '✈️'}
                   </span>
                 </div>
               </div>
@@ -131,7 +131,7 @@ export const PlaneSelectModal: React.FC<PlaneSelectModalProps> = ({ onSelect, on
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
           <div>
             <div className="text-[11px] text-cyan-400 font-bold uppercase tracking-wider font-mono">
-              ⚡ 蓄力雷擊特性 (LIGHTNING LOCK-ON SPEC)
+              ⚡ 蓄力雷擊特性 (STORM LOCK-ON SPEC)
             </div>
             <div className="text-xs sm:text-sm text-neutral-200 mt-0.5">
               {current.lightningDesc}
