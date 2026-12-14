@@ -1,6 +1,0 @@
-{
-  "name": "雲海王牌 CLOUD ACES - 街機縱向射擊",
-  "description": "Original vertical arcade shooter with storm lock-on charge, dieselpunk fighters, multi-stage bosses, and retro arcade cabinet mode.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
